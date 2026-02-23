@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+__pycache__/
+
+# Python cache
+*.pyc
+
+# Outputs (optional, but recommended)
+outputs/
+
+# Dataset (optional if large)
+data/
+
+# Environment variables
+.env
